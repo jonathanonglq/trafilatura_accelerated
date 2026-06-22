@@ -30,6 +30,12 @@ The optimization was validated against an untouched Trafilatura baseline using s
 
 Runtime varies by machine and corpus. The key guarantee tested here is output parity against the original implementation on the validation datasets.
 
+Dataset notes:
+
+- **Trafilatura eval** is Trafilatura's bundled multilingual evaluation corpus. It is represented by `tests/evaldata.json` plus HTML files under `tests/eval/` and `tests/cache/`.
+- **WCXB** is an external heldout web-page corpus used during this optimization work. It is not included in this package repository.
+- The benchmark table reports results from the accompanying experiment harness, not from upstream `tests/evaluate.py`.
+
 ## Installation
 
 Install directly from a clone:
