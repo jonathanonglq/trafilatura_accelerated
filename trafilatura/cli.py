@@ -5,9 +5,9 @@ Implementing a basic command-line interface.
 import argparse
 import logging
 import sys
-from importlib.metadata import version
 from platform import python_version
 
+from . import __version__
 from .cli_utils import (
     cli_crawler,
     cli_discovery,
@@ -130,7 +130,7 @@ def add_args(parser: argparse.ArgumentParser) -> argparse.ArgumentParser:
         "--version",
         help="show version information and exit",
         action="version",
-        version=f"Trafilatura {version('trafilatura')} - Python {python_version()}",
+        version=f"Trafilatura {__version__} - Python {python_version()}",
     )
 
     return parser

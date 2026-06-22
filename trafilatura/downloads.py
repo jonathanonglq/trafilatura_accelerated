@@ -10,7 +10,6 @@ from collections.abc import Callable, Generator
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from configparser import ConfigParser
 from functools import partial
-from importlib.metadata import version
 from io import BytesIO
 from time import sleep
 from typing import (
@@ -22,6 +21,7 @@ import urllib3
 from courlan import UrlStore
 from courlan.network import redirection_test
 
+from . import __version__
 from .settings import DEFAULT_CONFIG, Extractor
 from .utils import (
     HAS_ZSTD,
@@ -78,7 +78,7 @@ def _apply_curl_proxy(curl: "pycurl.Curl") -> None:
 DEFAULT_HEADERS = urllib3.util.make_headers(accept_encoding=True)
 if HAS_ZSTD and "zstd" not in DEFAULT_HEADERS["accept-encoding"]:
     DEFAULT_HEADERS["accept-encoding"] += ",zstd"
-USER_AGENT = "trafilatura/" + version("trafilatura") + " (+https://github.com/adbar/trafilatura)"
+USER_AGENT = f"trafilatura/{__version__} (+https://github.com/jonathanong/trafilatura-accelerated)"
 DEFAULT_HEADERS["User-Agent"] = USER_AGENT
 
 FORCE_STATUS = [

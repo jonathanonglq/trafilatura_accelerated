@@ -48,6 +48,13 @@ python -m pip install "trafilatura-accelerated @ git+https://github.com/jonathan
 
 This package installs the Python import package as `trafilatura`, so it is not designed to be installed side-by-side with upstream `trafilatura` in the same environment.
 
+From an existing local checkout, run:
+
+```bash
+cd /path/to/trafilatura-accelerated
+python -m pip install -e .
+```
+
 ## Usage
 
 Existing Trafilatura code should continue to work:
@@ -55,8 +62,9 @@ Existing Trafilatura code should continue to work:
 ```python
 import trafilatura
 
-downloaded = trafilatura.fetch_url("https://example.com/article")
-text = trafilatura.extract(downloaded)
+html = "<html><body><article><p>Hello from Trafilatura Accelerated.</p></article></body></html>"
+text = trafilatura.extract(html)
+print(text)
 ```
 
 The normal command-line entry point is also preserved:

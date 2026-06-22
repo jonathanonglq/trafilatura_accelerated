@@ -6,13 +6,13 @@ All functions related to XML generation, processing and validation.
 import csv
 import logging
 from html import unescape
-from importlib.metadata import version
 from io import StringIO
 from json import dumps as json_dumps
 from pathlib import Path
 
 from lxml.etree import DTD, Element, SubElement, XMLParser, _Element, fromstring, tostring
 
+from . import __version__
 from .settings import Document, Extractor
 from .utils import (
     is_element_in_item,
@@ -26,7 +26,7 @@ from .utils import (
 )
 
 LOGGER = logging.getLogger(__name__)
-PKG_VERSION = version("trafilatura")
+PKG_VERSION = __version__
 
 # validation
 TEI_SCHEMA = str(Path(__file__).parent / "data" / "tei_corpus.dtd")
