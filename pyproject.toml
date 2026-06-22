@@ -88,11 +88,11 @@ trafilatura = "trafilatura.cli:main"
 trafilatura-accelerated = "trafilatura.cli:main"
 
 [project.urls]
-"Homepage" = "https://github.com/jonathanong/trafilatura-accelerated"
-"Source" = "https://github.com/jonathanong/trafilatura-accelerated"
+"Homepage" = "https://github.com/jonathanonglq/trafilatura_accelerated"
+"Source" = "https://github.com/jonathanonglq/trafilatura_accelerated"
 "Upstream" = "https://github.com/adbar/trafilatura"
 "Upstream documentation" = "https://trafilatura.readthedocs.io"
-"Tracker" = "https://github.com/jonathanong/trafilatura-accelerated/issues"
+"Tracker" = "https://github.com/jonathanonglq/trafilatura_accelerated/issues"
 
 # Development extras
 [project.optional-dependencies]

@@ -78,7 +78,7 @@ def _apply_curl_proxy(curl: "pycurl.Curl") -> None:
 DEFAULT_HEADERS = urllib3.util.make_headers(accept_encoding=True)
 if HAS_ZSTD and "zstd" not in DEFAULT_HEADERS["accept-encoding"]:
     DEFAULT_HEADERS["accept-encoding"] += ",zstd"
-USER_AGENT = f"trafilatura/{__version__} (+https://github.com/jonathanong/trafilatura-accelerated)"
+USER_AGENT = f"trafilatura/{__version__} (+https://github.com/jonathanonglq/trafilatura_accelerated)"
 DEFAULT_HEADERS["User-Agent"] = USER_AGENT
 
 FORCE_STATUS = [

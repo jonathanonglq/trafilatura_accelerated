@@ -35,15 +35,15 @@ Runtime varies by machine and corpus. The key guarantee tested here is output pa
 Install directly from a clone:
 
 ```bash
-git clone https://github.com/jonathanong/trafilatura-accelerated.git
-cd trafilatura-accelerated
+git clone https://github.com/jonathanonglq/trafilatura_accelerated.git
+cd trafilatura_accelerated
 python -m pip install -e .
 ```
 
 Or install from a Git URL:
 
 ```bash
-python -m pip install "trafilatura-accelerated @ git+https://github.com/jonathanong/trafilatura-accelerated.git"
+python -m pip install "trafilatura-accelerated @ git+https://github.com/jonathanonglq/trafilatura_accelerated.git"
 ```
 
 This package installs the Python import package as `trafilatura`, so it is not designed to be installed side-by-side with upstream `trafilatura` in the same environment.
@@ -51,7 +51,7 @@ This package installs the Python import package as `trafilatura`, so it is not d
 From an existing local checkout, run:
 
 ```bash
-cd /path/to/trafilatura-accelerated
+cd /path/to/trafilatura_accelerated
 python -m pip install -e .
 ```
 
