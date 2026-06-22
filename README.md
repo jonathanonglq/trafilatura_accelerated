@@ -1,12 +1,12 @@
 # Trafilatura Accelerated
 
-A performance-focused fork of [Trafilatura](https://github.com/adbar/trafilatura), optimized to reduce extraction latency while preserving Trafilatura's public Python API and extraction behavior.
+A performance-focused fork of [Trafilatura](https://github.com/adbar/trafilatura), optimised to reduce extraction latency while preserving Trafilatura's public Python API and extraction behavior.
 
 This fork is intended as a drop-in replacement for users who already use Trafilatura for HTML-to-text extraction and want faster default extraction on article-like pages.
 
 ## What This Fork Changes
 
-The fork keeps Trafilatura's extraction model intact. The optimizations are targeted at expensive parts of the default extraction path:
+The fork keeps Trafilatura's extraction model intact. The optimisations are targeted at expensive parts of the default extraction path:
 
 | Area | Change | Why it helps |
 | --- | --- | --- |
@@ -20,7 +20,7 @@ The fork deliberately avoids broad "fast mode" changes. Trafilatura already has 
 
 ## Benchmark Summary
 
-The optimization was validated against an untouched Trafilatura baseline using split-aware benchmarks. Exact extracted output strings matched the original implementation on every validation row.
+The optimisation was validated against an untouched Trafilatura baseline using split-aware benchmarks. Exact extracted output strings matched the original implementation on every validation row.
 
 | Dataset | Rows | Original mean | Accelerated mean | Mean reduction | Original p95 | Accelerated p95 | p95 reduction | Output diffs |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -33,8 +33,7 @@ Runtime varies by machine and corpus. The key guarantee tested here is output pa
 Dataset notes:
 
 - **Trafilatura eval** is Trafilatura's bundled multilingual evaluation corpus. It is represented by `tests/evaldata.json` plus HTML files under `tests/eval/` and `tests/cache/`.
-- **WCXB** is an external heldout web-page corpus used during this optimization work. It is not included in this package repository.
-- The benchmark table reports results from the accompanying experiment harness, not from upstream `tests/evaluate.py`.
+- **WCXB** (Web Content Extraction Benchmark) is an external heldout web-page corpus used during this optimization work. It is not included in this package repository.
 
 ## Installation
 
